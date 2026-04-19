@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KrushiSeva - Agriculture Shop</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+ <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top home-navbar">
+  <div class="container">
+    <a class="navbar-brand fs-3" href="#">🌾 KrushiSeva</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+
+        <li class="nav-item">
+          <a class="nav-link active" href="#home">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" href="about.html">About Us</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link active dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            Products
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="seeds.html">Seeds</a></li>
+            <li><a class="dropdown-item" href="fertilizer.html">Fertilizers</a></li>
+            <li><a class="dropdown-item" href="pesticides.html">Pesticides</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" href="cart.html">
+            Cart <span id="cartCount" class="badge bg-light text-dark">0</span>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" href="contact1.html">Contact</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="btn btn-outline-light ms-lg-3" href="login.html">Login</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="btn btn-light ms-lg-2" href="admin.html">Admin</a>
+        </li>
+
+        <li class="nav-item ms-lg-2">
+
+<div class="user-profile">
+
+<button id="userBtn" onclick="toggleMenu()" class="btn btn-light">👤</button>
+
+<div class="dropdown-menu p-2" id="dropdownMenu">
+<p id="username" class="mb-1"></p>
+<a href="#" onclick="logout()">Logout</a>
+</div>
+
+</div>
+
+</li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  <!-- Hero Section -->
+  <section id="home">
+    <div id="carouselExample" class="carousel slide">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+         
+        <img src="./homepage.jpg" class="d-block w-100 hero-img" alt="Field" style="width: 100%; height: 800px; object-fit: cover;">
+        <div class="carousel-caption d-none d-md-block">
+          <div class="p-5">
+            <h1 >Eco-Friendly Solutions</h1>
+            <p >Boost yield with natural and safe agricultural products.</p>
+                    <a href="signup.html" class="btn btn-success mt-4 px-4 py-2 rounded-pill shadow">Create Account</a>
+
+
+            
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <!--button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button-->
+    </div>
+  </section>
+  
+
+
+
+  
+  <!--  About Us-->
+    <section id="about" class="py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-4 mb-md-0">
+          <img src="images/about.jpg" class="img-fluid rounded shadow" alt="About Us">
+        </div>
+        <div class="col-md-6">
+          <h2>About Us</h2>
+          <p> Welcome to <strong>KrushiSeva Agriculture Shop Management System</strong> — your trusted digital platform 
+          for managing seeds, fertilizers, pesticides, and other essential farming products. 
+          We are committed to transforming agriculture through innovation, making farming easier, smarter, and more productive.</p>
+          <p>Our system helps <strong>farmers and shop owners</strong> manage inventory, sales, and orders efficiently. 
+          With a user-friendly interface and transparent operations, we bring technology directly to the heart of agricultur.</p>
+        </div>
+      </div>
+    </div>
+  </section> 
+
+  <!-- Product Categories -->
+  <section id="categories" class="py-5">
+    <div class="container text-center">
+      <h2>Our Product Categories</h2>
+      <p class="mb-5">Choose from our wide range of agricultural products</p>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm hover-card">
+            <img src="images/seeds.jpg" class="card-img-top" alt="Seeds">
+            <div class="card-body">
+              <h5 class="card-title">Seeds</h5>
+              <p class="card-text">High-quality seeds for better yield and healthy crops.</p>
+              <a href="seeds.html" class="btn btn-success">Shop Seeds</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm hover-card">
+            <img src="images/fertilizer.jpg" class="card-img-top" alt="Fertilizers">
+            <div class="card-body">
+              <h5 class="card-title">Fertilizers</h5>
+              <p class="card-text">Organic and chemical fertilizers to enrich your soil.</p>
+              <a href="fertilizer.html" class="btn btn-success">Shop Fertilizers</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm hover-card">
+            <img src="images/pesticides.jpg" class="card-img-top" alt="Pesticides">
+            <div class="card-body">
+              <h5 class="card-title">Pesticides</h5>
+              <p class="card-text">Protect your crops with safe and effective pesticides.</p>
+              <a href="pesticidessssssssssssss.html" class="btn btn-success">Shop Pesticides</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="py-5 bg-light">
+    <div class="container text-center">
+      <h2>🌟 Featured Products</h2>
+      <p class="mb-5">Our best-selling agriculture products</p>
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm hover-card">
+            <img src="images/feature1.jpg" class="card-img-top mx-auto mt-3" style="width:300px; height:300px;"
+              alt="Wheat Seeds">
+            <div class="card-body">
+              <h5 class="card-title">Organic Wheat Seeds</h5>
+              <p class="text-success fw-bold">Rs 100</p>
+              <button class="btn btn-success w-100 btn-add" data-title="Organic Wheat Seeds" data-price="100" >Add to Cart</button>
+              
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm hover-card">
+            <img src="images/feature2.jpg" class="card-img-top mx-auto mt-3" style="width:300px; height:300px;"
+              alt="Bio Fertilizer">
+            <div class="card-body">
+              <h5 class="card-title">Natural Bio Fertilizer</h5>
+              <p class="text-success fw-bold">Rs 500</p>
+              <button class="btn btn-success w-100 btn-add" data-title="Natural Bio Fertilizer" data-price="500">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm hover-card">
+            <img src="images/feature3.jpg" class="card-img-top mx-auto mt-3" style="width:300px; height:300px;"
+              alt="Corn Seeds">
+            <div class="card-body">
+              <h5 class="card-title">Hybrid Corn Seeds</h5>
+              <p class="text-success fw-bold">Rs 90</p>
+              <button class="btn btn-success w-100 btn-add" data-title="Hybrid Corn Seeds" data-price="90">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        
+        
+        
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm hover-card">
+            <img src="images/feature4.jpg" class="card-img-top mx-auto mt-3" style="width: 300px; height: 300px;"
+              alt="Eco Pesticide">
+            <div class="card-body">
+              <h5 class="card-title">Eco-Friendly Pesticide</h5>
+              <p class="text-success fw-bold">Rs 150</p>
+              <button class="btn btn-success w-100 btn-add" data-title="Eco-Friendly Pesticide" data-price="150">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔥 DYNAMIC PRODUCTS FROM MONGODB -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">🌟 Available Products</h2>
+    <div id="homeProducts" class="product-grid"></div>
+  </div>
+</section>
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2>Contact Us</h2>
+        <p>We’re here to help you with all your agriculture needs</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <form>
+            <input type="text" class="form-control mb-3" placeholder="Your Name" required>
+            <input type="email" class="form-control mb-3" placeholder="Your Email" required>
+            <textarea class="form-control mb-3" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn btn-success w-100">Send Message</button>
+          </form>
+        </div>
+        <div class="col-md-6">
+          <h4>Get in Touch</h4>
+          <p>Krushiseva At Post: Kagal , Kolhapur</p>
+          <p>+91 9834241690</p>
+          <p>Email: info@krushiseva.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+<!-- Footer Section -->
+<footer class="footer-section text-white pt-5 pb-4">
+  <div class="container text-md-left">
+    <div class="row text-md-left">
+
+      <!-- About Section -->
+      <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mt-3">
+        <h4 class="text-uppercase fw-bold mb-4 text-success">🌾 KrushiSeva</h4>
+        <p>
+          Your trusted partner for seeds, fertilizers, and pesticides.
+          We empower farmers with eco-friendly products for a sustainable and greener tomorrow.
+        </p>
+        <div class="social-links mt-4">
+          <a href="#" class="text-white me-3 fs-4"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-white me-3 fs-4"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-white me-3 fs-4"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-white fs-4"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 text-success fw-bold">Quick Links</h5>
+        <p><a href="index.html" class="text-white text-decoration-none">Home</a></p>
+        <p><a href="about.html" class="text-white text-decoration-none">About Us</a></p>
+        <p><a href="#categories" class="text-white text-decoration-none">Products</a></p>
+        <p><a href="contact1.html" class="text-white text-decoration-none">Contact</a></p>
+      </div>
+
+      <!-- Products -->
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 text-success fw-bold">Our Products</h5>
+        <p><a href="seeds.html" class="text-white text-decoration-none">🌱 Seeds</a></p>
+        <p><a href="fertilizer.html" class="text-white text-decoration-none">🌿 Fertilizers</a></p>
+        <p><a href="pesticides.html" class="text-white text-decoration-none">🧴 Pesticides</a></p>
+        <p><a href="#" class="text-white text-decoration-none">🛒 Special Offers</a></p>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 text-success fw-bold">Contact Info</h5>
+        <p><i class="bi bi-geo-alt-fill text-success"></i> Kagal, Kolhapur</p>
+        <p><i class="bi bi-envelope-fill text-success"></i> support@krushiseva.com</p>
+        <p><i class="bi bi-telephone-fill text-success"></i> +91 9834241690</p>
+        <p><i class="bi bi-clock-fill text-success"></i> Mon - Sat: 9AM - 7PM</p>
+      </div>
+
+    </div>
+
+    <hr class="mb-4 mt-4 border-light">
+
+    <!-- Footer Bottom -->
+    <div class="row align-items-center">
+      <div class="col-md-8 col-lg-8">
+        <p class="mb-0">
+          © 2025 <strong class="text-success">KrushiSeva</strong>. All Rights Reserved.  
+          | Designed with for Farmers of India.
+        </p>
+      </div>
+      <div class="col-md-4 col-lg-4 text-md-end mt-3 mt-md-0">
+        <a href="#" class="text-white text-decoration-none me-3">Privacy Policy</a>
+        <a href="#" class="text-white text-decoration-none">Terms & Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap Icons CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+
+  <script>
+async function loadHomeProducts() {
+  try {
+    const res = await fetch("http://localhost:5000/api/item/list");
+    const products = await res.json();
+
+    const container = document.getElementById("homeProducts");
+    if (!container) return;
+
+    container.innerHTML = "";
+
+    products.forEach(p => {
+
+const div=document.createElement("div")
+
+div.className="product-card"
+
+div.innerHTML=`
+
+<img src="http://localhost:5000/${p.imagePath}" alt="${p.name}" />
+
+<h4>${p.name}</h4>
+
+<p>${p.description}</p>
+
+<p class="price">₹${p.price}</p>
+
+<button class="btn btn-success btn-sm mt-2" onclick='addToCart({ id: ${JSON.stringify(p._id)}, name: ${JSON.stringify(p.name)}, price: ${Number(p.price) || 0}, image: ${JSON.stringify(`http://localhost:5000/${p.imagePath}`)} })'>
+Add to Cart
+</button>
+
+`
+
+container.appendChild(div)
+
+})
+  } catch (err) {
+    console.log("Home products error:", err);
+  }
+}
+
+loadHomeProducts();
+
+function toggleMenu(){
+
+let menu=document.getElementById("dropdownMenu")
+
+if(menu.style.display==="block"){
+menu.style.display="none"
+}else{
+menu.style.display="block"
+}
+
+}
+
+function logout(){
+
+localStorage.removeItem("token")
+localStorage.removeItem("username")
+
+window.location.href="index.html"
+
+}
+
+window.addEventListener("load",()=>{
+
+let user=localStorage.getItem("username")
+
+if(user){
+document.getElementById("username").innerText=user
+}
+
+})
+</script>
+
+
+</body>
+
+</html>
